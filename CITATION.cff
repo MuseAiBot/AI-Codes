@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use AI-Codes, please cite it as below."
+type: software
+title: AI-Codes
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "AI Codes - machine-readable codes only AI models can read. Coarse-grid format v0.1, encoder, decoder, and t..."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/AI-Codes"
+url: "https://museaibot.github.io/AI-Codes/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
