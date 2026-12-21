@@ -1,7 +1,5 @@
 # AI Codes — Rough Draft Test Package
 
-![AI Codes](assets/hero.svg)
-
 
 Git-FED's idea (2026-12-06): a generated image like a QR code or barcode
 that only AI models can read, with some variants tailored to specific models.
